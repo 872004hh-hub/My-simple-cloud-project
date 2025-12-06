@@ -1,0 +1,164 @@
+/* -----------------------------------
+   الألوان الجديدة: البيج والوردي الهادئ
+   الخط المستخدم: Tahoma (موجود على معظم الأجهزة)
+-------------------------------------- */
+body {
+    font-family: 'Tahoma', sans-serif; /* تغيير الخط */
+    background-color: #f7f3f0; /* بيج فاتح (Beige) جداً للخلفية */
+    color: #4b4b4b; /* لون رمادي دافئ للنص */
+    margin: 0;
+    padding: 0;
+    text-align: right;
+    direction: rtl;
+}
+
+/* الترويسة (Header) */
+header {
+    background-color: #e0b0b0; /* لون وردي هادئ (Dusty Pink) */
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+header p {
+    color: #f4f0ef;
+    font-size: 1.1em;
+}
+
+/* المحتوى الرئيسي */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-top: 0;
+}
+
+/* كارت الوصفة (الـ Card) */
+.recipe-card {
+    background-color: #ffffff;
+    border: 1px solid #f0e0e0;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    transition: all 0.4s ease; /* حركة بطيئة ومميزة */
+}
+
+/* تأثير الماوس (الحركة) */
+.recipe-card:hover {
+    transform: translateY(-8px) scale(1.01); /* حركة أكبر وأكثر وضوحًا */
+    box-shadow: 0 15px 30px rgba(224, 176, 176, 0.4); /* ظل بلون وردي خفيف */
+}
+
+h2 {
+    color: #c44569; /* لون وردي غامق للمحتوى */
+    border-bottom: 3px solid #f4e8e8;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* التقييم والنجوم */
+.rating {
+    margin-bottom: 10px;
+    color: #ccc;
+    font-size: 1.1em;
+}
+
+.rating .gold {
+    color: #ffc34d; /* لون ذهبي/أصفر فاتح للنجوم */
+}
+
+/* تقسيم محتوى الوصفة (صورة + تفاصيل) */
+.recipe-content {
+    display: flex;
+    direction: rtl;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.image-placeholder {
+    flex: 0 0 300px;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 200px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.food-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.food-image:hover {
+    transform: scale(1.05); /* حركة تكبير خفيفة */
+}
+
+.details {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+}
+
+.ingredients, .steps {
+    flex: 1;
+    padding: 15px;
+    border-radius: 6px;
+    background-color: #fcf6f5; /* وردي فاتح جداً للخلفيات الداخلية */
+    border-right: 4px solid #e0b0b0; /* شريط جانبي بلون وردي الترويسة */
+}
+
+h3 {
+    color: #a35d6a; /* لون أحمر هادئ للعناوين الفرعية */
+    margin-top: 0;
+}
+
+/* رأي الطالبة (الـ Comment) - **التنسيق الجديد** */
+.student-opinion {
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px dashed #f0e0e0;
+    background-color: #fff9f5; /* بيج مائل للبياض */
+    border-radius: 8px;
+    font-style: italic;
+    color: #7d7d7d;
+}
+
+.opinion-title {
+    font-weight: bold;
+    color: #c44569;
+    font-style: normal;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* قسم النصائح */
+.tips-section {
+    background-color: #f7f3f0;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+    border-left: 5px solid #ffc34d; /* شريط أصفر لافت للنصائح */
+}
+
+.tips-section li {
+    background-color: #ffffff;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #d8c3c3; /* لون وردي رمادي للفوتر */
+    color: #4b4b4b;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
